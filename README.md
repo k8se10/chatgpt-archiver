@@ -1,5 +1,8 @@
 # ChatGPT Archiver
 
+> [!NOTE]
+> **Needs work, but sidelined for the time being.** Expect slow progress until it's picked back up.
+
 ChatGPT's "select all" / copy on chatgpt.com only grabs whatever's currently
 rendered on screen, not the whole conversation. This tool sidesteps that
 entirely: instead of scraping the page, it asks the same backend API the
